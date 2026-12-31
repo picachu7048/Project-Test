@@ -1,6 +1,8 @@
 <h1 align="center">🎙️ Project Test</h1>
 
-<p align="center"><a href="https://raj-kumar-soc-portfolio.adorablemarch128.chatgpt.site/#project-test"><strong>View Project Test on my portfolio</strong></a></p>
+<p align="center"><a href="https://picachu7048.github.io/#project-test"><strong>View Project Test on my portfolio</strong></a></p>
+
+<p align="center"><strong>Medium</strong> &nbsp;·&nbsp; <a href="https://medium.com/@picachuarmy199114/my-hinglish-ai-finished-training-and-still-got-its-own-name-wrong-cd1b3ebacb49">My Hinglish AI Finished Training and Still Got Its Own Name Wrong</a></p>
 
 <p align="center">
   <strong>Offline Hinglish conversation on a laptop with 4 GB of VRAM</strong><br>
